@@ -1,0 +1,5 @@
+1-complete the React project-False
+2-shop for house-True
+3-read last slayt and finish the egzercise-False
+4-complete the project on Bootcamp-True
+5-look for internship-False
